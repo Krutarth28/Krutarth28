@@ -1,4 +1,4 @@
-# Hi, I'm Krutarth Patel 👋
+# Hi, I'm Krutarth 👋
 
 I'm a Business Solutions Analyst and Software Engineering graduate (M.Eng.) based in Canada focused on turning complex sales, inventory, and operational data into clear business recommendations. I bridge technical teams and business leadership through data modeling, interactive dashboards, requirements analysis, and process automation.
 
