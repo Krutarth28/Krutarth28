@@ -4,7 +4,7 @@ I'm a Business Solutions Analyst and Software Engineering graduate (M.Eng.) base
 
 - 🔭 Focused on Business Analysis, BI Reporting, and Process Improvement.
 - 🎓 M.Eng. in Software Engineering (Carleton University) | B.Eng. in Information Technology (Gujarat Technological University).
-- 📫 Reach me: reachkrutarth2001@gmail.com | [LinkedIn]:- https://linkedin.com/in/krutarthjp
+- 📫 Reach me: reachkrutarth2001@gmail.com | LinkedIn:- https://linkedin.com/in/krutarthjp
 
 ---
 
